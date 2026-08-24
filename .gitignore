@@ -1,0 +1,41 @@
+# Xcode
+build/
+Build/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Swift Package Manager (SPM)
+.build/
+.swiftpm/
+
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSSharedFileList
+*.swp
+*~
+.Spotlight-V100
+.Trashes
+
+# Environment & Local Secrets
+.env
+.env.local
+*.pem
+*.cer
+
+# Logs & Temporary Files
+*.log
